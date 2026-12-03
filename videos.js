@@ -1,0 +1,33 @@
+// Danh sách video: sửa title để đổi tên hiển thị, đổi thứ tự dòng để đổi thứ tự trên web
+window.VIDEOS=[
+{"id":9,"title":"Roon Spa","cat":"Clinic - Spa","r":0.5625,"dur":67},
+{"id":2,"title":"Early summer outfits","cat":"Beauty TikTok","r":0.5625,"dur":40},
+{"id":13,"title":"Bsi. Dũng: RF Needle","cat":"Clinic - Spa","r":0.5625,"dur":64},
+{"id":1,"title":"Máy làm tóc 5 đầu","cat":"Beauty TikTok","r":0.5625,"dur":71},
+{"id":16,"title":"Bysol: Trẻ hóa Karisma","cat":"Clinic - Spa","r":0.5625,"dur":83},
+{"id":5,"title":"Contour hay má hồng?","cat":"Beauty TikTok","r":0.5625,"dur":97},
+{"id":30,"title":"Marketing toàn diện","cat":"Khóa học","r":0.5625,"dur":91},
+{"id":3,"title":"Thử màu son","cat":"Beauty TikTok","r":0.5625,"dur":65},
+{"id":18,"title":"Liệu trình da mặt","cat":"Clinic - Spa","r":0.5625,"dur":89},
+{"id":26,"title":"TalkMate AI 24/7","cat":"Khóa học","r":0.5625,"dur":147},
+{"id":11,"title":"Bsi. Dũng: Double Day","cat":"Clinic - Spa","r":0.5625,"dur":30},
+{"id":15,"title":"Bysol: Chăm sóc thư giãn","cat":"Clinic - Spa","r":0.5625,"dur":181},
+{"id":24,"title":"Quán luôn cháy bàn","cat":"Khóa học","r":0.5625,"dur":50},
+{"id":4,"title":"Gợi ý mỹ phẩm sale","cat":"Beauty TikTok","r":0.5625,"dur":124},
+{"id":20,"title":"Quản lý hay làm chủ?","cat":"Khóa học","r":0.5625,"dur":110},
+{"id":8,"title":"Bệnh viện Ngọc Ánh","cat":"Clinic - Spa","r":0.5625,"dur":54},
+{"id":28,"title":"Khóa học marketing","cat":"Khóa học","r":0.5625,"dur":83},
+{"id":6,"title":"Bsi. Nhâm: Corticoid","cat":"Clinic - Spa","r":0.5625,"dur":72},
+{"id":21,"title":"Kiểm chứng khóa học","cat":"Khóa học","r":0.7965,"dur":87},
+{"id":19,"title":"Liệu trình công nghệ cao","cat":"Clinic - Spa","r":1.7778,"dur":56},
+{"id":27,"title":"Kỹ năng thuyết trình","cat":"Khóa học","r":0.5625,"dur":290},
+{"id":12,"title":"Bsi. Dũng: Laser Peel","cat":"Clinic - Spa","r":0.5625,"dur":60},
+{"id":32,"title":"Kinh doanh tri thức","cat":"Khóa học","r":0.5625,"dur":198},
+{"id":10,"title":"Bsi. Dũng: Ưu đãi tháng 12","cat":"Clinic - Spa","r":0.5625,"dur":33},
+{"id":25,"title":"Kiến thức y dược","cat":"Khóa học","r":0.5625,"dur":92},
+{"id":14,"title":"Bsi. Dũng: Căng bóng da","cat":"Clinic - Spa","r":0.5625,"dur":60},
+{"id":22,"title":"Không trả lời được?","cat":"Khóa học","r":0.5625,"dur":77},
+{"id":7,"title":"Bsi. Nhâm: Chống nắng","cat":"Clinic - Spa","r":0.5625,"dur":39},
+{"id":29,"title":"Khóa học sức khỏe","cat":"Khóa học","r":0.5625,"dur":102}
+];
+window.RING=[9, 2, 20, 13, 1, 24, 16, 5, 18, 3, 30];
