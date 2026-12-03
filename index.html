@@ -19,7 +19,7 @@ section,.hero,.end{position:relative;padding-inline:var(--g)}section,.end{scroll
 .bar nav{display:flex;gap:40px}.bar nav a{position:relative;padding:9px 0}
 .bar nav a:after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;border-radius:2px;background:linear-gradient(90deg,#7b55f0,#d6c8ff);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--e)}
 .bar nav a:hover:after,.bar nav a.on:after{transform:scaleX(1);transform-origin:left}
-.hero{height:100svh;min-height:680px;overflow:hidden;background:radial-gradient(circle at 0 0,#5a35e0,transparent 23%)}
+.hero{height:100svh;min-height:680px;overflow-x:clip;background:radial-gradient(circle at 0 0,#5a35e0,transparent 23%)}
 .glow{position:absolute;left:calc(50% + 2.6vw);top:51%;width:min(820px,130vw);aspect-ratio:1;translate:-50% -50%;background:radial-gradient(circle,#7346ff 0,#4d22dcb8 28%,#2d109455 48%,transparent 68%);pointer-events:none}
 .stage{position:absolute;left:calc(50% + 2.6vw);top:51%;width:0;height:0;perspective:1300px;z-index:2}
 .ring,.f{position:absolute;transform-style:preserve-3d;will-change:transform}
